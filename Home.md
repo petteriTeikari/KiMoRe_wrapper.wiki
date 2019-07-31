@@ -1,6 +1,6 @@
 # KiMoRe
 
-Capecci, M., Ceravolo, M. G., Ferracuti, F., Iarlori, S., Monteriù, A., Romeo, L., & Verdini, F. (2019). **The KIMORE dataset: KInematic assessment of MOvement and clinical scores for remote monitoring of physical REhabilitation**. *IEEE Transactions on Neural Systems and Rehabilitation Engineering ( Volume: 27 , Issue: 7 , July 2019 )*. https://doi.org/10.1109/TNSRE.2019.2923060, [ResearchGate PDF](https://www.researchgate.net/publication/333791841_The_KIMORE_Dataset_KInematic_Assessment_of_MOvement_and_Clinical_Scores_for_Remote_Monitoring_of_Physical_REhabilitation)
+Capecci, M., Ceravolo, M. G., Ferracuti, F., Iarlori, S., Monteriù, A., Romeo, L., & Verdini, F. (2019). **The KIMORE dataset: KInematic assessment of MOvement and clinical scores for remote monitoring of physical REhabilitation**. *IEEE Transactions on Neural Systems and Rehabilitation Engineering ( Volume: 27 , Issue: 7 , July 2019 )*. https://doi.org/10.1109/TNSRE.2019.2923060(https://www.researchgate.net/publication/333791841_The_KIMORE_Dataset_KInematic_Assessment_of_MOvement_and_Clinical_Scores_for_Remote_Monitoring_of_Physical_REhabilitation)
 
 Dataset available for download from:
 
